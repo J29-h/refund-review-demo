@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "files_scanned": 84,
+  "private_terms_checked": 4,
+  "findings": [],
+  "backend_and_privacy_tests": "102 passed on Mac",
+  "frontend_validation": "TypeScript and Vite production build passed",
+  "git_ignore_validation": "16 private/generated paths ignored; 5 source paths retained",
+  "source_only": true,
+  "original_git_history_included": false,
+  "private_terms_included": false,
+  "database_included": false,
+  "data_files_included": false,
+  "original_artwork_included": false
+}
