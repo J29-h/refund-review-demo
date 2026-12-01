@@ -58,6 +58,7 @@ build/
 *.dll
 *.pyd
 *.png
+!docs/screenshots/*.png
 *.jpg
 *.jpeg
 *.heic

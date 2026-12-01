@@ -44,6 +44,9 @@ def audit(root, private_terms=()):
 
     for path in walk(root):
         relative = str(path.relative_to(root))
+        # README screenshots of fictional demo data are the only images allowed.
+        if relative.startswith('docs/screenshots/') and path.suffix == '.png':
+            continue
         if path.name not in SPECIAL_FILES and path.suffix not in ALLOWED_SUFFIXES:
             findings.append({'file': relative, 'reason': 'unexpected-file-type'})
             continue
